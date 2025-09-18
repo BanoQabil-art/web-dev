@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio and Video Properties Demo</title>
+</head>
+<body>
+
+  <h1>Audio Examples</h1>
+
+  <!-- Basic audio with controls -->
+  <h2>1. Basic Audio with Controls</h2>
+  
+  <audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Autoplay + loop + muted -->
+  <h2>2. Autoplay + Loop + Muted</h2>
+    <source src="./audio.mp3" type="audio/mpeg">
+
+  </audio>
+  <audio controls autoplay loop muted>
+    <source src="audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Preload attribute -->
+  <h2>3. Preload Attribute</h2>
+  <p><b>preload="auto"</b>: Load entire audio file (default in some browsers)</p>
+  <audio controls preload="auto">
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <p><b>preload="metadata"</b>: Only load file info (length, size, etc.)</p>
+  <audio controls preload="metadata">
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <p><b>preload="none"</b>: Do not load until user presses play</p>
+  <audio controls preload="none">
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <h1>🎬 Video Examples</h1>
+
+  <!-- Basic video -->
+  <h2>1. Basic Video with Controls</h2>
+  <video controls width="300" poster="./poster.jpg">
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Autoplay + muted (required for autoplay in most browsers) -->
+  <h2>2. Autoplay + Muted</h2>
+  <video autoplay muted loop width="400">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <!-- Poster image -->
+  <h2>3. Poster Attribute</h2>
+  <video controls width="400" poster="poster.jpg">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <!-- Multiple sources + track (subtitles) -->
+  <h2>4. Multiple Sources + Subtitles</h2>
+  <video controls width="400">
+    <source src="video.mp4" type="video/mp4">
+    <source src="movie.webm" type="video/webm">
+    <track src="subtitles.vtt" kind="subtitles" srclang="en" label="English">
+    Your browser does not support the video tag.
+  </video>
+
+</body>
+</html>
